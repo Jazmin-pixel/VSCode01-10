@@ -1,0 +1,8 @@
+¿Por qué nunca se guardan contraseñas en texto plano? ¿Qué hace bcrypt diferente?
+Nunca se guardan contraseñas en texto plano porque si un atacante logra hackear la base de datos, tendría acceso inmediato y directo a las cuentas de todos los usuarios. Además, como la gente suele reciclar contraseñas, ese hackeo pondría en riesgo sus cuentas en otros sitios web.
+
+Lo que hace diferente a bcrypt frente a otros métodos de encriptación o hashing tradicionales (como MD5 o SHA-256) se resume en dos características clave:
+
+Es deliberadamente lento (Factor de Trabajo): bcrypt implementa un algoritmo que consume tiempo y recursos de procesamiento a propósito. Puedes configurar este "costo" para que se adapte al hardware actual. Si un hacker roba la base de datos y quiere adivinar las contraseñas por fuerza bruta (probando millones de combinaciones por segundo), bcrypt ralentiza tanto el proceso que descifrarlas se vuelve prácticamente imposible por el tiempo y dinero que requeriría.
+
+Salting (Salado) automático: bcrypt genera e integra automáticamente una cadena aleatoria única (llamada salt) para cada contraseña antes de procesarla. Esto significa que si dos usuarios tienen exactamente la misma contraseña (por ejemplo, 123456), sus resultados guardados en la base de datos serán completamente diferentes, impidiendo que los atacantes usen listas de contraseñas ya calculadas (conocidas como rainbow tables).

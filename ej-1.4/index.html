@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Promedio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Calculadora de Promedio</h1>
+
+        <form id="form-materia" class="form-container">
+            <input type="text" name="nombre" placeholder="Materia" required>
+            <input type="number" name="nota" placeholder="Nota" step="0.1" required>
+            <input type="number" name="peso" placeholder="Peso %" required>
+            <button type="submit" id="btn-agregar">+ Agregar</button>
+        </form>
+
+        <div id="error-mensaje" class="error-hide">¡La suma de los pesos no puede superar el 100%!</div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Materia</th>
+                    <th>Nota</th>
+                    <th>Peso</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody id="tbody-materias"></tbody>
+        </table>
+
+        <div id="contenedor-resultado" class="resultado-box">
+            <div>
+                <small>PROMEDIO PONDERADO</small>
+                <div id="promedio-valor">0.00</div>
+            </div>
+            <div id="estado-texto">--</div>
+        </div>
+    </div>
+ <script src="app.js"></script>
+</body>
+</html>

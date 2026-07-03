@@ -1,0 +1,6 @@
+# ¿Qué diferencia hay entre <article> y <section>?
+La diferencia principal radica en la autonomía del contenido: <article> se utiliza para agrupar un bloque de información que tiene sentido completo por sí mismo y que podría ser extraído y reutilizado en cualquier otro sitio web (como una noticia o un producto), mientras que <section> sirve para organizar y fragmentar un documento en bloques temáticos o capítulos que dependen del contexto general de la página para ser plenamente comprendidos.
+
+
+# ¿Cuándo usarías una sobre la otra?
+Debes usar <article> cuando el contenido sea una pieza de información independiente —como la publicación de un blog, un comentario en un foro o la descripción de un proyecto en tu portafolio—; en cambio, debes elegir <section> cuando necesites dividir el diseño de tu página en bloques funcionales o áreas temáticas específicas que agrupen contenidos relacionados, tales como un apartado de "Testimonios", una zona de "Preguntas Frecuentes" o el formulario de "Contacto".

@@ -1,0 +1,126 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eea2e1; /* Fondo amarillo característico */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.pokedex-container {
+    width: 100%;
+    max-width: 750px;
+    padding: 20px;
+}
+
+/* Buscador */
+.search-box {
+    display: flex;
+    gap: 15px;
+    background: white;
+    border: 3px solid #111;
+    padding: 10px;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    font-size: 20px;
+    padding: 5px 10px;
+    outline: none;
+}
+
+.search-box button {
+    background-color: #0f172a;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Tarjeta de Información */
+.poke-card {
+    background: white;
+    border: 3px solid #111;
+    padding: 30px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.img-container {
+    background-color: #fef08a; /* Fondo suave para la imagen */
+    border-radius: 12px;
+    padding: 20px;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-container img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.info-container {
+    flex: 1;
+}
+
+.info-container h2 {
+    font-size: 36px;
+    margin: 0 0 15px 0;
+    text-transform: capitalize;
+}
+
+/* Contenedor de etiquetas de tipo */
+.types-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.type-badge {
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Diccionario visual de tipos principales */
+.fire { background-color: #ef4444; }
+.flying { background-color: #94a3b8; }
+.water { background-color: #3b82f6; }
+.grass { background-color: #22c55e; }
+.poison { background-color: #a855f7; }
+
+/* Tabla de Estadísticas */
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    font-size: 16px;
+    color: #475569;
+}
+
+.stats-grid strong {
+    color: #1e293b;
+}
+
+/* Estados */
+.loading, .error {
+    background: white;
+    border: 3px solid #111;
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+.error { color: #dc3545; }
